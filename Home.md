@@ -69,4 +69,4 @@ It is important to note that pulse oximetry is not an invasive method and it pro
 - https://www.analog.com/en/analog-dialogue/articles/pulse-oximeter-uses-aduc7024-microconverter.html
 - https://www.phippselectronics.com/product/heart-rate-and-pulse-oximeter-sensor-module-max30102/
 - ebay.... MAX30100 Heart-Rate Oximeter Pulse Sensor Pulse Sensor Module For Arduino
-
+ 
